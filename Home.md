@@ -5,5 +5,5 @@ Welcome to the SSRI HOW-TO wiki!
 | How To | Link |
 |-----------------|------|
 | Setting up a championship      | [Setting up a Championship](./Championship-Setup) |
-| After a race      |  [Post Race Actions](./Post-Race) |
+| Race Setup      |  [Pre- and Post Race Actions](./Race-Setup) |
 | When a championship ends      | [After a Championship](./Post-Championship) |
